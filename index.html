@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AL MAKKAH MECHING CENTRE | ملتان</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --brown:#541b13;
+    --dark:#2b0d09;
+
+    --gold:#d6a84f;
+    --lightgold:#f5d98c;
+
+    --cream:#fff8ed;
+    --white:#ffffff;
+
+}
+
+body{
+
+    font-family:'Noto Nastaliq Urdu',serif;
+
+    background:#fffaf5;
+
+    color:#2b1710;
+
+    overflow-x:hidden;
+
+}
+
+
+/* English / Numbers */
+
+.logo,
+.hero h1,
+.number strong,
+footer span{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+    right:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    padding:15px 7%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(43,13,9,.95);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 4px 20px rgba(0,0,0,.18);
+
+}
+
+
+/* Logo */
+
+.logo{
+
+    color:var(--gold);
+
+    font-size:22px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+}
+
+.logo span{
+
+    color:white;
+
+}
+
+
+/* Navigation */
+
+nav ul{
+
+    list-style:none;
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:19px;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--gold);
+
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    padding:150px 8% 80px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    radial-gradient(
+        circle at 20% 20%,
+        rgba(214,168,79,.20),
+        transparent 30%
+    ),
+
+    radial-gradient(
+        circle at 80% 80%,
+        rgba(84,27,19,.15),
+        transparent 30%
+    ),
+
+    linear-gradient(
+        135deg,
+        #fffaf5,
+        #f6e6cd
+    );
+
+}
+
+
+/* Decorative circles */
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border:1px solid rgba(214,168,79,.35);
+
+    border-radius:50%;
+
+    animation:rotate 18s linear infinite;
+
+}
+
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:650px;
+
+    height:650px;
+
+    border:1px solid rgba(84,27,19,.15);
+
+    border-radius:50%;
+
+    animation:rotate 25s linear infinite reverse;
+
+}
+
+
+/* Hero Content */
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+
+/* Welcome Badge */
+
+.badge{
+
+    display:inline-block;
+
+    padding:7px 25px;
+
+    border:1px solid var(--gold);
+
+    color:var(--brown);
+
+    border-radius:50px;
+
+    margin-bottom:25px;
+
+    font-size:20px;
+
+}
+
+
+/* Main Heading */
+
+.hero h1{
+
+    font-size:clamp(38px,7vw,76px);
+
+    color:var(--brown);
+
+    line-height:1.15;
+
+    margin-bottom:15px;
+
+}
+
+.hero h1 span{
+
+    color:var(--gold);
+
+}
+
+
+/* Urdu heading */
+
+.hero h2{
+
+    font-family:'Noto Nastaliq Urdu',serif;
+
+    font-size:clamp(25px,4vw,42px);
+
+    color:#422019;
+
+    margin-bottom:20px;
+
+}
+
+
+/* Hero paragraph */
+
+.hero p{
+
+    font-size:24px;
+
+    max-width:850px;
+
+    margin:auto;
+
+    line-height:2.2;
+
+    color:#68453a;
+
+}
+
+
+/* Buttons */
+
+.buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.btn{
+
+    padding:12px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-size:19px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+
+.btn-gold{
+
+    background:var(--gold);
+
+    color:#2b130d;
+
+    box-shadow:0 8px 25px rgba(214,168,79,.35);
+
+}
+
+
+.btn-dark{
+
+    background:var(--brown);
+
+    color:white;
+
+    box-shadow:0 8px 25px rgba(84,27,19,.25);
+
+}
+
+
+.btn:hover{
+
+    transform:translateY(-5px) scale(1.03);
+
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+
+    padding:95px 8%;
+
+}
+
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:55px;
+
+}
+
+
+.section-title small{
+
+    color:var(--gold);
+
+    font-size:21px;
+
+}
+
+
+.section-title h2{
+
+    font-size:42px;
+
+    color:var(--brown);
+
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+
+    background:white;
+
+}
+
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+
+/* About text */
+
+.about-text h3{
+
+    font-size:35px;
+
+    color:var(--brown);
+
+    margin-bottom:20px;
+
+}
+
+
+.about-text p{
+
+    font-size:22px;
+
+    line-height:2.3;
+
+    color:#63483f;
+
+    margin-bottom:15px;
+
+}
+
+
+/* Information card */
+
+.info-card{
+
+    background:
+
+    linear-gradient(
+        145deg,
+        #5c2016,
+        #2d0d09
+    );
+
+    padding:45px;
+
+    border-radius:25px;
+
+    color:white;
+
+    box-shadow:0 20px 45px rgba(43,13,9,.2);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+.info-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:180px;
+
+    height:180px;
+
+    border:1px solid rgba(214,168,79,.4);
+
+    border-radius:50%;
+
+    top:-80px;
+
+    left:-80px;
+
+}
+
+
+.info-card h3{
+
+    color:var(--gold);
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+
+.info-card p{
+
+    font-size:22px;
+
+    line-height:2.2;
+
+}
+
+
+.owner{
+
+    font-family:'Poppins',sans-serif;
+
+    color:white;
+
+    font-size:28px !important;
+
+    direction:ltr;
+
+    text-align:right;
+
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.services{
+
+    background:var(--cream);
+
+}
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+.card{
+
+    background:white;
+
+    padding:40px 25px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    border:1px solid rgba(214,168,79,.25);
+
+    transition:.4s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 18px 35px rgba(84,27,19,.13);
+
+    border-color:var(--gold);
+
+}
+
+
+.icon{
+
+    width:75px;
+
+    height:75px;
+
+    margin:0 auto 20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#fff3d7;
+
+    font-size:34px;
+
+}
+
+
+.card h3{
+
+    color:var(--brown);
+
+    font-size:27px;
+
+    margin-bottom:12px;
+
+}
+
+
+.card p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    color:#73584f;
+
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+
+    background:
+
+    linear-gradient(
+        rgba(43,13,9,.97),
+        rgba(43,13,9,.97)
+    );
+
+    color:white;
+
+}
+
+
+.contact .section-title h2{
+
+    color:white;
+
+}
+
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+}
+
+
+.contact-box{
+
+    background:rgba(255,255,255,.07);
+
+    border:1px solid rgba(214,168,79,.3);
+
+    border-radius:22px;
+
+    padding:35px;
+
+}
+
+
+.contact-box h3{
+
+    color:var(--gold);
+
+    font-size:28px;
+
+    margin-bottom:12px;
+
+}
+
+
+.contact-box p{
+
+    font-size:22px;
+
+    line-height:2.2;
+
+}
+
+
+/* =========================
+   PHONE NUMBERS
+========================= */
+
+.number{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:16px;
+
+    margin-top:15px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,.07);
+
+    flex-wrap:wrap;
+
+}
+
+
+.number strong{
+
+    direction:ltr;
+
+    color:white;
+
+    font-size:19px;
+
+}
+
+
+/* Mini buttons */
+
+.mini-buttons{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+.mini{
+
+    padding:8px 15px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-family:'Noto Nastaliq Urdu',serif;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+.call{
+
+    background:#e5b84f;
+
+    color:#2b130d;
+
+}
+
+
+.whatsapp{
+
+    background:#25D366;
+
+    color:white;
+
+}
+
+
+.mini:hover{
+
+    transform:scale(1.07);
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:#1d0805;
+
+    color:#cdb8ae;
+
+    text-align:center;
+
+    padding:30px 15px;
+
+    font-size:18px;
+
+}
+
+
+footer span{
+
+    color:var(--gold);
+
+}
+
+
+/* =========================
+   FLOATING WHATSAPP
+========================= */
+
+.float-wa{
+
+    position:fixed;
+
+    left:22px;
+
+    bottom:22px;
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:30px;
+
+    text-decoration:none;
+
+    z-index:999;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+    animation:pulse 2s infinite;
+
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+@keyframes pulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.12);
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:800px){
+
+    nav{
+
+        padding:13px 5%;
+
+    }
+
+
+    nav ul{
+
+        gap:10px;
+
+    }
+
+
+    nav ul li a{
+
+        font-size:14px;
+
+    }
+
+
+    .logo{
+
+        font-size:15px;
+
+    }
+
+
+    .hero{
+
+        padding:135px 5% 75px;
+
+    }
+
+
+    .hero p{
+
+        font-size:19px;
+
+    }
+
+
+    section{
+
+        padding:75px 5%;
+
+    }
+
+
+    .about-grid,
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+
+    .about-text h3{
+
+        font-size:29px;
+
+    }
+
+
+    .about-text p{
+
+        font-size:20px;
+
+    }
+
+
+    .info-card{
+
+        padding:35px 25px;
+
+    }
+
+
+    .number{
+
+        justify-content:center;
+
+        text-align:center;
+
+    }
+
+
+    .number strong{
+
+        width:100%;
+
+    }
+
+
+    .mini-buttons{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<nav>
+
+    <div class="logo">
+
+        AL <span>MAKKAH</span>
+
+    </div>
+
+
+    <ul>
+
+        <li>
+            <a href="#home">
+                ہوم
+            </a>
+        </li>
+
+        <li>
+            <a href="#about">
+                ہمارے بارے میں
+            </a>
+        </li>
+
+        <li>
+            <a href="#services">
+                خدمات
+            </a>
+        </li>
+
+        <li>
+            <a href="#contact">
+                رابطہ
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =====================================
+     HOME
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+
+        <div class="badge">
+
+            ✦ خوش آمدید ✦
+
+        </div>
+
+
+        <h1>
+
+            AL <span>MAKKAH</span><br>
+
+            MECHING CENTRE
+
+        </h1>
+
+
+        <h2>
+
+            اعلیٰ معیار — بہترین ریٹس
+
+        </h2>
+
+
+        <p>
+
+            ہمارے ہاں ہر قسم کی میچنگ
+            ہول سیل ریٹ پر دستیاب ہیں۔
+
+            بہترین معیار اور مناسب قیمت
+            ہماری پہچان ہے۔
+
+        </p>
+
+
+        <div class="buttons">
+
+
+            <a
+                href="#contact"
+                class="btn btn-gold">
+
+                📞 رابطہ کریں
+
+            </a>
+
+
+            <a
+                href="https://wa.me/923106527883"
+                target="_blank"
+                class="btn btn-dark">
+
+                💬 WhatsApp کریں
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section class="about" id="about">
+
+
+    <div class="section-title">
+
+        <small>
+
+            ہمارے بارے میں
+
+        </small>
+
+
+        <h2>
+
+            AL MAKKAH MECHING CENTRE
+
+        </h2>
+
+    </div>
+
+
+
+    <div class="about-grid">
+
+
+        <div class="about-text">
+
+
+            <h3>
+
+                آپ کا اعتماد، ہماری پہچان
+
+            </h3>
+
+
+            <p>
+
+                ال مکہ میچنگ سینٹر میں آپ کو
+                ہر قسم کی میچنگ بہترین معیار
+                اور ہول سیل ریٹ پر دستیاب ہے۔
+
+            </p>
+
+
+            <p>
+
+                ہمارا مقصد اپنے گاہکوں کو
+                بہترین مصنوعات، مناسب قیمت
+                اور بہترین سروس فراہم کرنا ہے۔
+
+            </p>
+
+
+            <p>
+
+                آپ ہمارے دیے گئے نمبرز پر
+                کسی بھی وقت رابطہ کر سکتے ہیں۔
+
+            </p>
+
+
+        </div>
+
+
+
+        <div class="info-card">
+
+
+            <h3>
+
+                پروپرائٹر
+
+            </h3>
+
+
+            <p class="owner">
+
+                AHSAN ALI
+
+            </p>
+
+
+            <p>
+
+                ال مکہ میچنگ سینٹر
+
+            </p>
+
+
+            <p>
+
+                📍 حسین آگاہی چوک بازار،
+                گلی نور دین، ملتان
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     SERVICES
+===================================== -->
+
+<section class="services" id="services">
+
+
+    <div class="section-title">
+
+
+        <small>
+
+            ہماری خصوصیات
+
+        </small>
+
+
+        <h2>
+
+            ہماری خدمات
+
+        </h2>
+
+
+    </div>
+
+
+
+    <div class="cards">
+
+
+        <!-- CARD 1 -->
+
+        <div class="card">
+
+
+            <div class="icon">
+
+                🧵
+
+            </div>
+
+
+            <h3>
+
+                ہر قسم کی میچنگ
+
+            </h3>
+
+
+            <p>
+
+                ہر قسم کی میچنگ مناسب قیمت
+                اور بہترین معیار کے ساتھ
+                دستیاب ہے۔
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+
+            <div class="icon">
+
+                💰
+
+            </div>
+
+
+            <h3>
+
+                ہول سیل ریٹ
+
+            </h3>
+
+
+            <p>
+
+                بہترین اور مناسب ہول سیل
+                ریٹس پر معیاری میچنگ
+                حاصل کریں۔
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+
+            <div class="icon">
+
+                ⭐
+
+            </div>
+
+
+            <h3>
+
+                بہترین معیار
+
+            </h3>
+
+
+            <p>
+
+                گاہک کی تسلی اور بہترین
+                معیار ہماری اولین ترجیح ہے۔
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     CONTACT
+===================================== -->
+
+<section class="contact" id="contact">
+
+
+    <div class="section-title">
+
+
+        <small>
+
+            ہم سے رابطہ کریں
+
+        </small>
+
+
+        <h2>
+
+            آج ہی رابطہ کریں
+
+        </h2>
+
+
+    </div>
+
+
+
+    <div class="contact-grid">
+
+
+        <!-- ADDRESS -->
+
+        <div class="contact-box">
+
+
+            <h3>
+
+                📍 ہمارا پتہ
+
+            </h3>
+
+
+            <p>
+
+                حسین آگاہی چوک بازار،
+                گلی نور دین، ملتان
+
+            </p>
+
+
+            <h3 style="margin-top:30px;">
+
+                👤 پروپرائٹر
+
+            </h3>
+
+
+            <p>
+
+                AHSAN ALI
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- NUMBERS -->
+
+        <div class="contact-box">
+
+
+            <h3>
+
+                📞 ہمارے نمبرز
+
+            </h3>
+
+
+
+            <!-- NUMBER 1 -->
+
+            <div class="number">
+
+
+                <strong>
+
+                    03106527883
+
+                </strong>
+
+
+                <div class="mini-buttons">
+
+
+                    <a
+                        href="tel:+923106527883"
+                        class="mini call">
+
+                        📞 کال
+
+                    </a>
+
+
+                    <a
+                        href="https://wa.me/923106527883"
+                        target="_blank"
+                        class="mini whatsapp">
+
+                        WhatsApp
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- NUMBER 2 -->
+
+            <div class="number">
+
+
+                <strong>
+
+                    03075117663
+
+                </strong>
+
+
+                <div class="mini-buttons">
+
+
+                    <a
+                        href="tel:+923075117663"
+                        class="mini call">
+
+                        📞 کال
+
+                    </a>
+
+
+                    <a
+                        href="https://wa.me/923075117663"
+                        target="_blank"
+                        class="mini whatsapp">
+
+                        WhatsApp
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FLOATING WHATSAPP
+===================================== -->
+
+<a
+    href="https://wa.me/923106527883"
+    target="_blank"
+    class="float-wa"
+    title="WhatsApp">
+
+    💬
+
+</a>
+
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    © 2026
+
+    <span>
+        AL MAKKAH MECHING CENTRE
+    </span>
+
+    — تمام حقوق محفوظ ہیں۔
+
+</footer>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+
+/* Scroll Animation */
+
+const elements = document.querySelectorAll(
+
+    '.card, .about-text, .info-card, .contact-box'
+
+);
+
+
+const observer = new IntersectionObserver(
+
+    entries => {
+
+
+        entries.forEach(entry => {
+
+
+            if(entry.isIntersecting){
+
+
+                entry.target.style.animation =
+                'fadeUp .8s ease forwards';
+
+
+            }
+
+        });
+
+
+    },
+
+    {
+
+        threshold:0.15
+
+    }
+
+);
+
+
+elements.forEach(el => {
+
+
+    el.style.opacity='0';
+
+
+    observer.observe(el);
+
+
+});
+
+
+/* Navbar Smooth Scroll */
+
+document.querySelectorAll('nav a').forEach(link => {
+
+
+    link.addEventListener('click', function(e){
+
+        e.preventDefault();
+
+
+        const target =
+        document.querySelector(
+            this.getAttribute('href')
+        );
+
+
+        target.scrollIntoView({
+
+            behavior:'smooth'
+
+        });
+
+
+    });
+
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
